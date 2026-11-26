@@ -29,8 +29,51 @@ Après avoir installé Visual Studio Code, j'ai procédé à l'installation du l
  •J'ai accédé à la rubrique Downloads.
  •J'ai téléchargé la version Python 3.15.2 pour Windows.
  •Une fois le téléchargement terminé, j'ai lancé le fichier d'installation .exe.
-2. Installation de Python
+
+3. Installation de Python
  •J'ai ouvert le fichier d'installation téléchargé.
  •J'ai vérifié les options d'installation.
  •J'ai lancé l'installation de Python.
  •J'ai attendu que le processus se termine.
+
+4. Premier programme : boucle, saisie utilisateur et affichage
+
+Pour tester l'exécution de Python dans VS Code, j'ai écrit un premier script qui demande un nom cinq fois de suite avant d'afficher un message de fin.
+
+```python
+for i in range(5):
+    nom = input("Quel est votre nom ? ")
+    print("Bienvenue", nom)
+
+print("Fin du programme")
+```
+6. Deuxième programme : boucle `while`, calculs et nettoyage de saisie (`HelloMan-inf.py`)
+
+Ce second script, nommé HelloMan-inf.py, répète des opérations mathématiques tant que l'utilisateur répond `"OUI"` (même avec des espaces ou des minuscules).
+
+```python
+
+# Crée et initialise une variable reponse à "OUI"
+reponse = "OUI"
+
+# Crée une boucle while qui continue tant que la variable reponse est égale à "OUI"
+while reponse == "OUI":
+    # Demander la saisie de deux valeurs à l'utilisateur et les convertir en float
+    valeur1 = float(input("Quelle est votre première valeur ? "))
+    valeur2 = float(input("Quelle est votre deuxième valeur ? "))
+
+    # Affiche le résultat de l'addition et de l'exponentiation des deux valeurs
+    print("Le résultat de", valeur1, "+", valeur2, "=", valeur1 + valeur2)
+    print("Le résultat de", valeur1, "^", valeur2, "=", valeur1 ** valeur2)
+
+    # Demande à l'utilisateur s'il veut continuer, supprime les espaces et passe en majuscules
+    reponse = input("Voulez-vous continuer ? ")
+    reponse = reponse.strip().upper()
+    print(reponse)
+
+print("Fin du programme")
+
+```
+
+
+
